@@ -1,0 +1,8 @@
+node_modules/
+screenshots/
+.env
+.DS_Store
+*.log
+reports/
+.idea/
+.vscode/

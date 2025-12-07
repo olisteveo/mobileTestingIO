@@ -1,0 +1,33 @@
+{
+  "name": "mobile-testing-io",
+  "version": "1.0.0",
+  "description": "WebdriverIO mobile testing automation for ParentApp (iOS and Android)",
+  "main": "index.js",
+  "scripts": {
+    "test": "wdio run wdio.conf.js",
+    "test:watch": "wdio run wdio.conf.js --watch",
+    "test:ios": "wdio run wdio.conf.js --capabilities.platformName=iOS",
+    "test:android": "wdio run wdio.conf.js --capabilities.platformName=Android",
+    "test:browserstack": "wdio run browserstack-mobile.conf.js",
+    "test:browserstack:ios": "wdio run browserstack-mobile.conf.js --capabilities.platformName=iOS",
+    "test:browserstack:android": "wdio run browserstack-mobile.conf.js --capabilities.platformName=Android",
+    "test:browserstack:app": "wdio run browserstack-app.conf.js",
+    "test:browserstack:app:ios": "wdio run browserstack-app.conf.js --capabilities.platformName=iOS",
+    "test:browserstack:app:android": "wdio run browserstack-app.conf.js --capabilities.platformName=Android"
+  },
+  "keywords": ["webdriverio", "appium", "mobile", "ios", "android", "automation"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@wdio/cli": "9.20.0",
+    "@wdio/local-runner": "9.20.0",
+    "@wdio/mocha-framework": "9.20.0",
+    "@wdio/spec-reporter": "9.20.0",
+    "webdriverio": "9.20.0",
+    "appium": "2.4.1",
+    "appium-uiautomator2-driver": "3.1.0",
+    "appium-xcuitest-driver": "7.0.0",
+    "expect-webdriverio": "5.5.0"
+  }
+}
