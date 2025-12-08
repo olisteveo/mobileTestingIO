@@ -271,7 +271,7 @@ mobileTestingIO/
 - [BrowserStack App Automate](https://www.browserstack.com/app-automate)
 - [Mocha Test Framework](https://mochajs.org)
 
-## 👤 Support
+## Support
 
 For issues or questions:
 1. Check BrowserStack session logs

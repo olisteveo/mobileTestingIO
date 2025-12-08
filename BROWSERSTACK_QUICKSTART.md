@@ -1,10 +1,10 @@
 # BrowserStack Mobile Testing - Quick Start
 
 ## Why BrowserStack Sample App?
-- ✅ No build complications (already on BrowserStack servers)
-- ✅ Perfect for testing WebdriverIO automation code
-- ✅ Real devices (not emulators)
-- ✅ Immediate testing without dependencies
+- No build complications (already on BrowserStack servers)
+- Perfect for testing WebdriverIO automation code
+- Real devices (not emulators)
+- Immediate testing without dependencies
 
 ## Prerequisites
 1. BrowserStack account with Appium capability
