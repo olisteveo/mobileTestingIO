@@ -2,7 +2,7 @@
 
 Comprehensive mobile automation testing setup for ParentApp using WebdriverIO, Appium, and BrowserStack App Automate.
 
-## 📋 Project Overview
+## Project Overview
 
 - **Test Framework**: WebdriverIO 9.20.0 with Mocha
 - **Mobile Driver**: Appium 2.4.1 (XCUITest for iOS, UiAutomator2 for Android)
@@ -10,7 +10,7 @@ Comprehensive mobile automation testing setup for ParentApp using WebdriverIO, A
 - **App**: .NET 9.0 MAUI - ParentApp (cross-platform iOS/Android)
 - **Test Scenarios**: 20+ tests covering auth, dashboard, and child details flows
 
-## 🏗️ Architecture
+## Architecture
 
 ### Page Objects (test/pageobjects/)
 - **base.page.js** - Base class with platform detection and helper methods
@@ -45,7 +45,7 @@ Comprehensive mobile automation testing setup for ParentApp using WebdriverIO, A
 - **browserstack-mobile.conf.js** - BrowserStack web browser testing
 - **browserstack-app.conf.js** - BrowserStack native app testing (ParentApp)
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Prerequisites
 ```bash
@@ -130,35 +130,35 @@ source .env && npm run test:browserstack:app:ios
 source .env && npm run test:browserstack:app:android
 ```
 
-## 📊 Test Scenarios
+## Test Scenarios
 
 ### Authentication (auth.spec.js)
-- ✅ Login screen displays correctly
-- ✅ Invalid credentials show error message
-- ✅ Empty email validation
-- ✅ Empty password validation
-- ✅ Forgot password navigation
-- ✅ Signup navigation
+- Login screen displays correctly
+- Invalid credentials show error message
+- Empty email validation
+- Empty password validation
+- Forgot password navigation
+- Signup navigation
 
 ### Dashboard (dashboard.spec.js)
-- ✅ Dashboard loads after login
-- ✅ Children list displays
-- ✅ Child cards are clickable
-- ✅ Child info displays in card
-- ✅ Can navigate between children
-- ✅ Notification badge shows
-- ✅ Menu opens correctly
-- ✅ Settings navigation works
+- Dashboard loads after login
+- Children list displays
+- Child cards are clickable
+- Child info displays in card
+- Can navigate between children
+- Notification badge shows
+- Menu opens correctly
+- Settings navigation works
 
 ### Child Details (child-details.spec.js)
-- ✅ Child details page loads
-- ✅ Attendance card displays
-- ✅ Grades card displays
-- ✅ Assignments card displays
-- ✅ Can refresh data
-- ✅ Back navigation works
+- Child details page loads
+- Attendance card displays
+- Grades card displays
+- Assignments card displays
+- Can refresh data
+- Back navigation works
 
-## 🔍 Selector Strategy
+## Selector Strategy
 
 ### iOS (Accessibility IDs)
 ```javascript
@@ -226,7 +226,7 @@ await this.waitForElement(selector, 30000); // 30 seconds
 - Check BrowserStack storage quota
 - Try uploading via dashboard UI manually
 
-## 📚 File Structure
+## File Structure
 ```
 mobileTestingIO/
 ├── test/
@@ -248,23 +248,23 @@ mobileTestingIO/
 └── README.md                            # This file
 ```
 
-## 🔐 Security
+## Security
 
 - **Credentials**: Store in `.env` (git-ignored)
 - **Never commit**: `BROWSERSTACK_USERNAME`, `BROWSERSTACK_ACCESS_KEY`
 - **Access key**: Treat like a password - regenerate if exposed
 
-## 📝 Next Steps
+## Next Steps
 
-1. ✅ Build ParentApp (Android APK + iOS app)
-2. ✅ Upload apps to BrowserStack
-3. ✅ Update app IDs in browserstack-app.conf.js
-4. ✅ Run: `source .env && npm run test:browserstack:app`
-5. ✅ Review BrowserStack dashboard for results
-6. ✅ Fix any failing tests with correct selectors
-7. ✅ Add CI/CD integration (GitHub Actions, etc.)
+1. Build ParentApp (Android APK + iOS app)
+2. Upload apps to BrowserStack
+3. Update app IDs in browserstack-app.conf.js
+4. Run: `source .env && npm run test:browserstack:app`
+5. Review BrowserStack dashboard for results
+6. Fix any failing tests with correct selectors
+7. Add CI/CD integration (GitHub Actions, etc.)
 
-## 📖 Resources
+## Resources
 
 - [WebdriverIO Documentation](https://webdriver.io)
 - [Appium Documentation](https://appium.io)
@@ -281,6 +281,6 @@ For issues or questions:
 
 ---
 
-**Status**: ✅ Infrastructure ready - awaiting ParentApp build completion
+**Status**: Infrastructure ready - awaiting ParentApp build completion
 **Last Updated**: Today
 **Test Count**: 20 scenarios across 3 spec files

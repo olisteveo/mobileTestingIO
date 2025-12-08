@@ -76,6 +76,6 @@ exports.config = {
     // Hooks
     // ============
     onPrepare: function(config, capabilities) {
-        console.log('🚀 Connecting to Appium server...');
+        console.log('Connecting to Appium server...');
     },
 };

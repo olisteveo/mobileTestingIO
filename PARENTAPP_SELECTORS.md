@@ -27,42 +27,42 @@ Use **Android Studio Inspector** or Appium Inspector:
 
 | Component | iOS Accessibility ID | Android Resource ID | Current Status |
 |-----------|----------------------|---------------------|-----------------|
-| Home Tab | `homeTab` | `com.parentapp:id/home_tab` | ❌ Update needed |
-| Messages Tab | `messagesTab` | `com.parentapp:id/messages_tab` | ❌ Update needed |
-| Settings Tab | `settingsTab` | `com.parentapp:id/settings_tab` | ❌ Update needed |
-| Back Button | `backButton` | `com.parentapp:id/back_button` | ❌ Update needed |
-| Logout Button | `logoutButton` | `com.parentapp:id/logout_button` | ❌ Update needed |
+| Home Tab | `homeTab` | `com.parentapp:id/home_tab` | Update needed |
+| Messages Tab | `messagesTab` | `com.parentapp:id/messages_tab` | Update needed |
+| Settings Tab | `settingsTab` | `com.parentapp:id/settings_tab` | Update needed |
+| Back Button | `backButton` | `com.parentapp:id/back_button` | Update needed |
+| Logout Button | `logoutButton` | `com.parentapp:id/logout_button` | Update needed |
 
 ### HomePage (Home Screen)
 
 | Component | iOS Accessibility ID | Android Resource ID | Current Status |
 |-----------|----------------------|---------------------|-----------------|
-| Welcome Message | `welcomeText` | `com.parentapp:id/welcome_message` | ❌ Update needed |
-| Child List | `childList` | `com.parentapp:id/child_list` | ❌ Update needed |
-| Child Card | `childCard_0` | `com.parentapp:id/child_card_0` | ❌ Update needed |
-| Refresh Button | `refreshButton` | `com.parentapp:id/refresh_button` | ❌ Update needed |
-| Notifications Badge | `notificationsBadge` | `com.parentapp:id/notifications_badge` | ❌ Update needed |
-| Announcements | `announcements` | `com.parentapp:id/announcements` | ❌ Update needed |
+| Welcome Message | `welcomeText` | `com.parentapp:id/welcome_message` | Update needed |
+| Child List | `childList` | `com.parentapp:id/child_list` | Update needed |
+| Child Card | `childCard_0` | `com.parentapp:id/child_card_0` | Update needed |
+| Refresh Button | `refreshButton` | `com.parentapp:id/refresh_button` | Update needed |
+| Notifications Badge | `notificationsBadge` | `com.parentapp:id/notifications_badge` | Update needed |
+| Announcements | `announcements` | `com.parentapp:id/announcements` | Update needed |
 
 ### MessagesPage (Messaging)
 
 | Component | iOS Accessibility ID | Android Resource ID | Current Status |
 |-----------|----------------------|---------------------|-----------------|
-| Message List | `messageList` | `com.parentapp:id/message_list` | ❌ Update needed |
-| Message Item | `messageItem_0` | `com.parentapp:id/message_item_0` | ❌ Update needed |
-| Compose Button | `composeButton` | `com.parentapp:id/compose_button` | ❌ Update needed |
-| Search Field | `messageSearch` | `com.parentapp:id/message_search` | ❌ Update needed |
-| Message Count | `messageCount` | `com.parentapp:id/message_count` | ❌ Update needed |
+| Message List | `messageList` | `com.parentapp:id/message_list` | Update needed |
+| Message Item | `messageItem_0` | `com.parentapp:id/message_item_0` | Update needed |
+| Compose Button | `composeButton` | `com.parentapp:id/compose_button` | Update needed |
+| Search Field | `messageSearch` | `com.parentapp:id/message_search` | Update needed |
+| Message Count | `messageCount` | `com.parentapp:id/message_count` | Update needed |
 
 ### SettingsPage (User Settings)
 
 | Component | iOS Accessibility ID | Android Resource ID | Current Status |
 |-----------|----------------------|---------------------|-----------------|
-| User Name Field | `userNameField` | `com.parentapp:id/user_name_field` | ❌ Update needed |
-| User Email Field | `userEmailField` | `com.parentapp:id/user_email_field` | ❌ Update needed |
-| Settings Header | `settingsHeader` | `com.parentapp:id/settings_header` | ❌ Update needed |
-| Preferences Toggle | `preferencesToggle` | `com.parentapp:id/preferences_toggle` | ❌ Update needed |
-| Logout Button | `logoutButton` | `com.parentapp:id/logout_button` | ❌ Update needed |
+| User Name Field | `userNameField` | `com.parentapp:id/user_name_field` | Update needed |
+| User Email Field | `userEmailField` | `com.parentapp:id/user_email_field` | Update needed |
+| Settings Header | `settingsHeader` | `com.parentapp:id/settings_header` | Update needed |
+| Preferences Toggle | `preferencesToggle` | `com.parentapp:id/preferences_toggle` | Update needed |
+| Logout Button | `logoutButton` | `com.parentapp:id/logout_button` | Update needed |
 
 ---
 

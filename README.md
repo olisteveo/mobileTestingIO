@@ -323,7 +323,7 @@ const homeTab = new UiSelector().resourceId('com.parentapp:id/home_tab');
 
 ## Next Steps
 
-1. **Receive built ParentApp from build** ✅ Scheduled for tomorrow
+1. **Receive built ParentApp from build** - Scheduled for tomorrow
 2. **Upload APK/IPA to BrowserStack** - After build completion
 3. **Update app IDs in browserstack-app.conf.js** - After BrowserStack upload
 4. **Run ParentApp tests** - `npm run test:browserstack:app`

@@ -112,21 +112,21 @@ exports.config = {
     // Hooks
     // ============
     onPrepare: function() {
-        console.log('🚀 Starting ParentApp tests on BrowserStack...');
+        console.log('Starting ParentApp tests on BrowserStack...');
     },
 
     afterTest: async function(test, context, { error, result, duration, passed, retries }) {
         if (error) {
-            console.log(`❌ Test failed: ${test.title}`);
+            console.log(`Test failed: ${test.title}`);
             console.error(error.message);
         }
     },
 
     onComplete: async function(exitCode, config, capabilities, results) {
         if (exitCode === 0) {
-            console.log('\n✅ All ParentApp tests passed!');
+            console.log('\nAll ParentApp tests passed!');
         } else {
-            console.log('\n❌ Some tests failed.');
+            console.log('\nSome tests failed.');
         }
     }
 };
